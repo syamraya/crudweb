@@ -1,0 +1,13 @@
+:root { --primary: #4e73df; --success: #1cc88a; --danger: #e74a3b; --dark: #5a5c69; }
+body { font-family: 'Nunito', sans-serif; background-color: #f8f9fc; color: #333; margin: 0; padding: 20px; }
+.container { max-width: 1000px; margin: auto; background: white; padding: 30px; border-radius: 12px; box-shadow: 0 0 20px rgba(0,0,0,0.05); }
+h2 { color: var(--primary); margin-bottom: 20px; border-left: 5px solid var(--primary); padding-left: 15px; }
+table { width: 100%; border-collapse: collapse; margin-top: 20px; }
+th { background: var(--primary); color: white; padding: 15px; text-align: left; }
+td { padding: 12px; border-bottom: 1px solid #e3e6f0; }
+.btn { padding: 8px 16px; border-radius: 5px; text-decoration: none; color: white; font-weight: bold; font-size: 13px; cursor: pointer; border: none; }
+.btn-add { background: var(--success); display: inline-block; margin-bottom: 20px; }
+.btn-edit { background: #f6c23e; color: #333; }
+.btn-delete { background: var(--danger); }
+.thumb { width: 50px; height: 50px; border-radius: 8px; object-fit: cover; }
+form input { width: 100%; padding: 12px; margin: 10px 0; border: 1px solid #d1d3e2; border-radius: 5px; box-sizing: border-box; }
